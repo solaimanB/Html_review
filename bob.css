@@ -1,0 +1,38 @@
+body{
+    background-color: orangered;
+    color:red;
+}
+h1 {
+    color: antiquewhite;
+    background-color: darkred;
+}
+#Mike{
+    font-weight: bold;
+    color: lightpink;
+    border: 2px solid black;
+
+}
+a {
+    color: gray;
+
+}
+a:hover{
+    color: darkturquoise;
+    text-decoration: none;
+
+}
+img {
+    float: right;
+    border: 2px solid gray;
+
+}
+div {
+    display: inline;
+
+}
+#anders {
+    background-color: black;
+}
+.groene_tekst {
+    color: green;
+}
